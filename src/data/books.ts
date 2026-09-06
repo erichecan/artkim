@@ -7,7 +7,7 @@ export type Book = {
   genre: string;
   tagline: string;
   description: string;
-  isbn: string;
+  isbn?: string;
   priceCAD: number | null;
   paymentLink: string;
   coverImage: string;
@@ -76,7 +76,6 @@ export const books: Book[] = [
       "Celebrate your baby's very first year with love, joy, and unforgettable memories.",
     description:
       "First Birthday For You is a heartwarming keepsake book designed to capture every precious moment — from tiny milestones to big celebrations.\n\nA beautiful memory to cherish today, and a treasure to look back on forever.\n\nBecause the first year only happens once. Xiao Hai creates heartfelt books that celebrate childhood, family, and meaningful life moments.",
-    isbn: "978-1-0694463-0-5",
     priceCAD: 11.99,
     paymentLink: "https://buy.stripe.com/dRm5kF54IgHpeuG7xx8bS04",
     coverImage: "/covers/first-birthday-for-you.jpg",
