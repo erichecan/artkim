@@ -68,14 +68,13 @@ export const books: Book[] = [
   },
   {
     slug: "first-birthday-for-you",
-    title: "First Birthday For You",
-    subtitle: "A Memory Book to Celebrate Baby's First Year",
+    title: "First Birthday",
     author: "Xiao Hai",
     genre: "Children's / Keepsake",
     tagline:
       "Celebrate your baby's very first year with love, joy, and unforgettable memories.",
     description:
-      "First Birthday For You is a heartwarming keepsake book designed to capture every precious moment — from tiny milestones to big celebrations.\n\nA beautiful memory to cherish today, and a treasure to look back on forever.\n\nBecause the first year only happens once. Xiao Hai creates heartfelt books that celebrate childhood, family, and meaningful life moments.",
+      "First Birthday is a heartwarming keepsake book designed to capture every precious moment — from tiny milestones to big celebrations.\n\nA beautiful memory to cherish today, and a treasure to look back on forever.\n\nBecause the first year only happens once. Xiao Hai creates heartfelt books that celebrate childhood, family, and meaningful life moments.",
     priceCAD: 11.99,
     paymentLink: "https://buy.stripe.com/dRm5kF54IgHpeuG7xx8bS04",
     coverImage: "/covers/first-birthday-for-you.jpg",
